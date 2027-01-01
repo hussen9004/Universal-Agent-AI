@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+openai-agents
+sqlalchemy
+psycopg[binary]
+python-dotenv
